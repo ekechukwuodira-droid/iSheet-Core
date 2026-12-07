@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
 #include "sheetcore/func_dynarray/dynarray.hpp"
 #include "sheetcore/formula/array_utils.hpp"
 

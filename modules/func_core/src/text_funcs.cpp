@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
 #include "sheetcore/func_core/register.hpp"
 #include "arg_helpers.hpp"
 

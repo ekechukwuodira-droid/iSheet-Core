@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
 #include "sheetcore/io_xlsx/xlsx_codec.hpp"
 #include "idoc/container/byteorder.hpp"
 

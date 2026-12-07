@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
 #include "sheetcore/formula/parser.hpp"
 #include "sheetcore/formula/token.hpp"
 
@@ -202,8 +204,8 @@ private:
             return parseArrayLiteral();
         }
 
-        // Sheet-qualified reference: SheetName!A1 or 'Sales 2026'!A1:B10
-        if ((t.type == TokenType::Identifier || t.type == TokenType::QuotedIdentifier) &&
+        // Sheet-qualified reference: SheetName!A1, Sheet1!A1, or 'Sales 2026'!A1:B10
+        if ((t.type == TokenType::Identifier || t.type == TokenType::QuotedIdentifier || t.type == TokenType::CellRef) &&
             peek(1).type == TokenType::Bang) {
             std::string sheetName = t.text;
             advance(); // sheetName

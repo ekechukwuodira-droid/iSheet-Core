@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later
+// Copyright (c) 2026 Luminiz Technologies Limited.
 #include "sheetcore/calc/calculation_engine.hpp"
 #include "sheetcore/calc/workbook_adapter.hpp"
 #include "sheetcore/formula/evaluator.hpp"

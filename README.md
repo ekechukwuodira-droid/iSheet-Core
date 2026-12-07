@@ -4,7 +4,7 @@ The spreadsheet engine behind the iSuite apps: workbook and worksheet model, for
 
 ## Licence
 
-iSheet Core is free software under the GNU Lesser General Public License, version 3 or later (LGPL-3.0-or-later). See `LICENSE` (the LGPL text) and `COPYING` (the GPL text it refers to). Changes to the library must be shared under the same terms, and applications may link to it, including proprietary ones.
+iSheet Core is open source under the Luminiz Open Enhancement Licence, version 1.0 or any later version (`LOEL-1.0-or-later`); see `LICENSE`. Applications of any kind, including proprietary ones, may use it, linked statically or dynamically. If you distribute a changed iSheet Core, or run one as an online service, publish the changed library's source code under the same licence. The questions and answers at the end of `LICENSE` cover the common cases.
 
 ## Building
 

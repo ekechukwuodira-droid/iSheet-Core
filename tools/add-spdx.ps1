@@ -3,7 +3,7 @@
 #                                 .\tools\add-spdx.ps1 -Apply     (writes the changes)
 param([switch]$Apply)
 
-$line = "// SPDX-License-Identifier: LGPL-3.0-or-later`r`n"
+$line = "// SPDX-License-Identifier: LicenseRef-LOEL-1.0-or-later`r`n"
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $roots = @("modules", "shared", "tools") | Where-Object { Test-Path $_ }
 $changed = 0

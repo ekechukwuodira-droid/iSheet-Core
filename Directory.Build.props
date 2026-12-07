@@ -1,7 +1,7 @@
 <Project>
   <!-- Licence and authorship for every iSheet Core module. Each source file carries an SPDX line (see tools\add-spdx.ps1). -->
   <PropertyGroup>
-    <SheetCoreLicense>LGPL-3.0-or-later</SheetCoreLicense>
+    <SheetCoreLicense>LicenseRef-LOEL-1.0-or-later</SheetCoreLicense>
     <SheetCoreCopyright>Copyright (C) 2026 Luminiz Technologies Limited</SheetCoreCopyright>
   </PropertyGroup>
 
